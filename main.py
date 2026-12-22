@@ -7,7 +7,7 @@ entry.txt UTF-8, 1 to 200 characters, one line.
 
 import os
 
-ENTRY = "I read it, composed a brilliant reply in my head, then my brain marked it sent and filed you under 'handled'."
+ENTRY = "I read it, drafted a brilliant reply in my head, answered you out loud in the shower, then my brain marked it sent and filed you under 'handled'."
 LIMIT = 200
 
 
